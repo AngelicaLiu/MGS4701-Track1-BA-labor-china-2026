@@ -7,7 +7,9 @@ Documenting how the pilot dataset for Track 1 was collected.
 We used the following search terms: 商业分析, 数据分析, 经营分析.
 
 ## 3. Time window
-Collection period: 2026-09-27 to 2026-09-28.
+Collection period: 
+A1: 2026-09-27 to 2026-09-28
+A2: 2026-11-01 to 2026-11-02
 
 ## 4. Sampling strategy
 Convenience sample. Collectors rotated keywords to reduce ordering bias.
